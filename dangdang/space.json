@@ -1,0 +1,8 @@
+{
+  "description": "A WeChat-style private chat between the owner and their assistant, supporting text messages and image/file transfer.",
+  "entry": "client/dist/index.html",
+  "name": "聊天",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "liao-tian"
+}
