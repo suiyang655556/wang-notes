@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #ededed;
+  --surface: #ffffff;
+  --text: #191919;
+  --dim: #888888;
+  --border: #dcdcdc;
+  --accent: #07c160;
+  --on-accent: #ffffff;
+  --radius: 8px;
+  --header-bg: #ededed;
+  --input-bg: #f7f7f7;
+  --bubble-me: #95ec69;
+  --bubble-me-text: #191919;
+  --bubble-other: #ffffff;
+  --bubble-other-text: #191919;
+  --danger: #fa5151;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #111111;
+    --surface: #1e1e1e;
+    --text: #e8e8e8;
+    --dim: #8a8a8a;
+    --border: #2e2e2e;
+    --accent: #07c160;
+    --on-accent: #ffffff;
+    --header-bg: #191919;
+    --input-bg: #191919;
+    --bubble-me: #2f9e5f;
+    --bubble-me-text: #ffffff;
+    --bubble-other: #2c2c2c;
+    --bubble-other-text: #e8e8e8;
+  }
+}
+
+body {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2rem;
+  }
+}
+
+@keyframes typing-dot {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.35; }
+  30% { transform: translateY(-3px); opacity: 1; }
+}
+.typing-dot {
+  animation: typing-dot 1.2s infinite ease-in-out;
+}
+.typing-dot:nth-child(2) { animation-delay: 0.15s; }
+.typing-dot:nth-child(3) { animation-delay: 0.3s; }
+@media (prefers-reduced-motion: reduce) {
+  .typing-dot { animation: none; opacity: 0.7; }
+}
